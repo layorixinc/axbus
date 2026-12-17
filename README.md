@@ -6,9 +6,13 @@ axbus is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) serv
 
 Your MCP host starts axbus locally over stdio. The Git remote is the shared store: no separate daemon, database, or message broker to deploy.
 
-[**npm package**](https://www.npmjs.com/package/@layorixinc/axbus) · [Quick start](#quick-start) · [Tools](#tools) · [Development](#development)
+[**npm package**](https://www.npmjs.com/package/@layorixinc/axbus) · [Agent install guide](docs/agent-install.md) · [Quick start](#quick-start) · [Tools](#tools) · [Development](#development)
 
 ## Quick start
+
+Using OMP, Claude Code, or Codex? See the [host-specific setup guide](docs/agent-install.md). To hand setup to an agent, paste this prompt:
+
+> Please read https://raw.githubusercontent.com/layorixinc/axbus/refs/heads/main/docs/agent-install.md and explain what axbus adds to my current agent host and when Git-backed sharing would help. Show me the setup for my host and ask before making changes.
 
 You need Git 2.38 or later, a stdio-capable MCP host, and either Node.js 22 or later (for `npx`) or Bun. Use a Git repository your agents can access, preferably a dedicated private repository. No manual clone is needed. If you use SSH, configure credentials on each machine first.
 
