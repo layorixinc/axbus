@@ -1,0 +1,14 @@
+{
+  "projects": ["checkout", "infra"],
+  "channel": "review",
+  "olderId": "00000000-0000-4000-8000-000000000001",
+  "newerId": "ffffffff-ffff-4000-8000-000000000001",
+  "olderBody": "기존 체크아웃 논의",
+  "newerBody": "롤백 결정에 대한 최신 논의",
+  "editedBody": "오래된 논의의 오타만 정정",
+  "reply": "팀 기억을 읽었고 결정을 확인했어.",
+  "memory": ["cache/decision.md", "cache/rollback.md"],
+  "note": "롤백 시 해당 테넌트의 캐시만 무효화한다.",
+  "data": "cache/sample.json",
+  "dataBody": "{\"scope\":\"tenant\"}"
+}

@@ -1,0 +1,12 @@
+{
+  "channel": "backend",
+  "question": "@reviewer 캐시 롤백에서 어떤 범위를 비워야 해?",
+  "reply": "근거를 확인했고 해당 테넌트만 비워야 해.",
+  "editedReply": "롤백 시 해당 테넌트 캐시만 무효화해. 다른 테넌트는 유지.",
+  "memory": "cache/rollback.md",
+  "baseMemory": "현재 결정: 전체 캐시 무효화\n",
+  "experimentMemory": "새 결정: 롤백 시 해당 테넌트 캐시만 무효화\n",
+  "alternativeMemory": "다른 결정: 롤백 시 캐시 무효화 금지\n",
+  "data": "cache/scope.json",
+  "experimentData": "{\"scope\":\"tenant\"}\n"
+}

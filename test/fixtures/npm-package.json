@@ -1,0 +1,6 @@
+{
+  "project": "package-smoke",
+  "agent": "installed-agent",
+  "channel": "packaging",
+  "body": "npm tarball에서 설치한 에이전트가 보낸 메시지"
+}

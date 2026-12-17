@@ -1,0 +1,10 @@
+{
+  "channel": "cache-tests",
+  "initial": "이 메시지는 이미 캐시에 있다.",
+  "remoteOnly": "이 메시지는 다른 머신에 해당하는 캐시에서 게시했다.",
+  "duringOutage": "원격 장애 중에는 게시되면 안 된다.",
+  "memoryPath": "cache/decision.md",
+  "memory": "스냅샷에서 팀 결정을 읽는다.\n",
+  "dataPath": "cache/input.json",
+  "data": "{\"revision\":1}\n"
+}

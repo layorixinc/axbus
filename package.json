@@ -1,0 +1,31 @@
+{
+  "name": "@layorixinc/axbus",
+  "version": "0.1.0",
+  "description": "Git-backed MCP for sharing agent messages, memory, and data",
+  "type": "module",
+  "bin": { "axbus": "dist/axbus.js" },
+  "files": ["dist/axbus.js"],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "bun build src/mcp/server.ts --target=node --packages=external --outfile=dist/axbus.js",
+    "prepack": "bun run build",
+    "publish:npm": "npm publish --access public",
+    "check": "tsc --noEmit",
+    "test:package": "node --test test/package.test.mjs",
+    "test": "bun test test/publication.test.ts && node --test test/flow.test.mjs test/reliability.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "proper-lockfile": "^4.1.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/proper-lockfile": "^4.1.4",
+    "typescript": "^5.9.0"
+  }
+}
